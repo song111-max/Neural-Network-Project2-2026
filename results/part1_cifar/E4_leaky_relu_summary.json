@@ -1,0 +1,24 @@
+{
+  "name": "E4_leaky_relu",
+  "params": 373834,
+  "best_test_acc": 0.8075,
+  "final_test_acc": 0.8066,
+  "epochs": 30,
+  "train_seconds": 4429.485348701477,
+  "config": {
+    "name": "E4_leaky_relu",
+    "model": {
+      "widths": [
+        64,
+        128,
+        256
+      ],
+      "activation": "leaky_relu",
+      "use_bn": true,
+      "use_dropout": true,
+      "num_blocks": 0
+    },
+    "loss": "ce",
+    "optimizer": "adamw"
+  }
+}

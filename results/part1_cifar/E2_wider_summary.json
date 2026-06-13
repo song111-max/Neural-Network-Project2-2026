@@ -1,0 +1,24 @@
+{
+  "name": "E2_wider",
+  "params": 373834,
+  "best_test_acc": 0.8325,
+  "final_test_acc": 0.8318,
+  "epochs": 30,
+  "train_seconds": 2319.0608355998993,
+  "config": {
+    "name": "E2_wider",
+    "model": {
+      "widths": [
+        64,
+        128,
+        256
+      ],
+      "activation": "relu",
+      "use_bn": true,
+      "use_dropout": false,
+      "num_blocks": 0
+    },
+    "loss": "ce",
+    "optimizer": "adamw"
+  }
+}

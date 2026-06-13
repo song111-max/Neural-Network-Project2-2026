@@ -1,0 +1,25 @@
+{
+  "name": "E5_sgd_momentum",
+  "params": 1923914,
+  "best_test_acc": 0.8577,
+  "final_test_acc": 0.8577,
+  "epochs": 30,
+  "train_seconds": 60614.39659833908,
+  "config": {
+    "name": "E5_sgd_momentum",
+    "model": {
+      "widths": [
+        64,
+        128,
+        256
+      ],
+      "activation": "relu",
+      "use_bn": true,
+      "use_dropout": true,
+      "num_blocks": 1
+    },
+    "loss": "ce",
+    "optimizer": "sgd",
+    "weight_decay": 0.0005
+  }
+}

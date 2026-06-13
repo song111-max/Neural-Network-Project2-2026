@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.20
+matplotlib>=3.5
+tqdm>=4.60
+
+# MindSpore (install on Ascend cluster only, version must match CANN):
+# mindspore-ascend>=2.2

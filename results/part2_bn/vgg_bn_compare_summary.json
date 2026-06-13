@@ -1,0 +1,14 @@
+{
+  "VGG_A": {
+    "params": 9750922,
+    "best_val_acc": 0.777,
+    "final_train_acc": 0.97004,
+    "final_val_acc": 0.7702
+  },
+  "VGG_A_BatchNorm": {
+    "params": 9758474,
+    "best_val_acc": 0.8273,
+    "final_train_acc": 0.98434,
+    "final_val_acc": 0.8206
+  }
+}

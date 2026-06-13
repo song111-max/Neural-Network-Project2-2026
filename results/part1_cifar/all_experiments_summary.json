@@ -1,0 +1,148 @@
+[
+  {
+    "name": "E1_baseline",
+    "params": 94538,
+    "best_test_acc": 0.7007,
+    "final_test_acc": 0.7007,
+    "epochs": 30,
+    "train_seconds": 1148.8888909816742,
+    "config": {
+      "name": "E1_baseline",
+      "model": {
+        "widths": [
+          32,
+          64,
+          128
+        ],
+        "activation": "relu",
+        "use_bn": false,
+        "use_dropout": false,
+        "num_blocks": 0
+      },
+      "loss": "ce",
+      "optimizer": "adamw"
+    }
+  },
+  {
+    "name": "E2_wider",
+    "params": 373834,
+    "best_test_acc": 0.8325,
+    "final_test_acc": 0.8318,
+    "epochs": 30,
+    "train_seconds": 2319.0608355998993,
+    "config": {
+      "name": "E2_wider",
+      "model": {
+        "widths": [
+          64,
+          128,
+          256
+        ],
+        "activation": "relu",
+        "use_bn": true,
+        "use_dropout": false,
+        "num_blocks": 0
+      },
+      "loss": "ce",
+      "optimizer": "adamw"
+    }
+  },
+  {
+    "name": "E3_label_smooth",
+    "params": 373834,
+    "best_test_acc": 0.8104,
+    "final_test_acc": 0.8099,
+    "epochs": 30,
+    "train_seconds": 2595.6423926353455,
+    "config": {
+      "name": "E3_label_smooth",
+      "model": {
+        "widths": [
+          64,
+          128,
+          256
+        ],
+        "activation": "relu",
+        "use_bn": true,
+        "use_dropout": true,
+        "num_blocks": 0
+      },
+      "loss": "label_smooth",
+      "optimizer": "adamw"
+    }
+  },
+  {
+    "name": "E4_leaky_relu",
+    "params": 373834,
+    "best_test_acc": 0.8075,
+    "final_test_acc": 0.8066,
+    "epochs": 30,
+    "train_seconds": 4429.485348701477,
+    "config": {
+      "name": "E4_leaky_relu",
+      "model": {
+        "widths": [
+          64,
+          128,
+          256
+        ],
+        "activation": "leaky_relu",
+        "use_bn": true,
+        "use_dropout": true,
+        "num_blocks": 0
+      },
+      "loss": "ce",
+      "optimizer": "adamw"
+    }
+  },
+  {
+    "name": "E5_sgd_momentum",
+    "params": 1923914,
+    "best_test_acc": 0.8577,
+    "final_test_acc": 0.8577,
+    "epochs": 30,
+    "train_seconds": 60614.39659833908,
+    "config": {
+      "name": "E5_sgd_momentum",
+      "model": {
+        "widths": [
+          64,
+          128,
+          256
+        ],
+        "activation": "relu",
+        "use_bn": true,
+        "use_dropout": true,
+        "num_blocks": 1
+      },
+      "loss": "ce",
+      "optimizer": "sgd",
+      "weight_decay": 0.0005
+    }
+  },
+  {
+    "name": "E6_best",
+    "params": 1923914,
+    "best_test_acc": 0.9142,
+    "final_test_acc": 0.9123,
+    "epochs": 30,
+    "train_seconds": 11595.344794511795,
+    "config": {
+      "name": "E6_best",
+      "model": {
+        "widths": [
+          64,
+          128,
+          256
+        ],
+        "activation": "relu",
+        "use_bn": true,
+        "use_dropout": true,
+        "num_blocks": 1
+      },
+      "loss": "label_smooth",
+      "optimizer": "adamw",
+      "weight_decay": 0.0001
+    }
+  }
+]

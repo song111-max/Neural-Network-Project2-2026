@@ -1,0 +1,24 @@
+{
+  "name": "E3_label_smooth",
+  "params": 373834,
+  "best_test_acc": 0.8104,
+  "final_test_acc": 0.8099,
+  "epochs": 30,
+  "train_seconds": 2595.6423926353455,
+  "config": {
+    "name": "E3_label_smooth",
+    "model": {
+      "widths": [
+        64,
+        128,
+        256
+      ],
+      "activation": "relu",
+      "use_bn": true,
+      "use_dropout": true,
+      "num_blocks": 0
+    },
+    "loss": "label_smooth",
+    "optimizer": "adamw"
+  }
+}

@@ -1,0 +1,18 @@
+# Data & large artifacts
+codes/data/
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+
+# Local notes / exports (do not submit)
+report/PJ2报告.html
+*学习指南*.md
+results/submission_manifest.json
+results/results_summary.json
+
+# Keep result summaries and figures; checkpoints uploaded to ModelScope (not GitHub)
+results/**/checkpoints/*.pt
+
+# Temp download folder
+results/NEW-D/

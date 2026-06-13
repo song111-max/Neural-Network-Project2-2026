@@ -1,0 +1,25 @@
+{
+  "name": "E6_best",
+  "params": 1923914,
+  "best_test_acc": 0.9142,
+  "final_test_acc": 0.9123,
+  "epochs": 30,
+  "train_seconds": 11595.344794511795,
+  "config": {
+    "name": "E6_best",
+    "model": {
+      "widths": [
+        64,
+        128,
+        256
+      ],
+      "activation": "relu",
+      "use_bn": true,
+      "use_dropout": true,
+      "num_blocks": 1
+    },
+    "loss": "label_smooth",
+    "optimizer": "adamw",
+    "weight_decay": 0.0001
+  }
+}
